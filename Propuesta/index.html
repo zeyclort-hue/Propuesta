@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Propuesta para Nayelli 💖</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- Pantalla de bienvenida -->
+    <section id="welcome" class="screen active fondo1">
+      <div class="card">
+        <h1>Hola Nayelli 💕</h1>
+        <p>Hoy quiero mostrarte algo que hice con todo mi corazón...</p>
+
+        <div class="photo-space">
+          <img src="assets/Naye01.jpg" alt="Foto de nosotros">
+          <img src="assets/Naye08.jpg" alt="Otra foto linda">
+        </div>
+
+        <button id="start-btn" class="btn primary">Comenzar 💘</button>
+      </div>
+    </section>
+
+    <!-- Mini juego 1 -->
+    <section id="game1" class="screen fondo2">
+      <h2>Mini Juego 1: Encuentra a Kirby 💗</h2>
+      <p>Haz clic en Kirby para continuar...</p>
+
+      <div id="characters" class="character-grid">
+        <img src="assets/snoopy.png" alt="Snoopy" class="char">
+        <img src="assets/kirby.png" alt="Kirby" id="kirby" class="char">
+        <img src="assets/simon.jpg" alt="simon" class="char">
+	
+
+      </div>
+
+            <!-- Easter egg escondido -->
+      <div class="easter-egg">
+        <img src="assets/Naye02.jpg" class="char" onclick="this.nextElementSibling.classList.toggle('show')">
+    
+      </div>
+    </section>
+
+    <!-- Mini juego 2 -->
+    <section id="game2" class="screen fondo3">
+      <h2>Mini Juego 2: Elige tu camino 💫</h2>
+      <p>Elige el personaje que más te guste:</p>
+
+      <div class="choices">
+        <button class="choice" data-msg="Elegiste a Snoopy 🐾, tan soñadora como tú.">Snoopy</button>
+        <button class="choice" data-msg="Elegiste a Kirby 💖, igual que tú, pura ternura.">Kirby</button>
+        <button class="choice" data-msg="Elegiste a Monchikis, tan espontánea y esa difinitivamente esa eres TÚ .">Monchikis</button>
+      </div>
+
+      <p id="game2-msg" class="game-msg"></p>
+      <button id="game2-next" class="btn primary hidden">Continuar</button>
+
+      <div class="photo-space">
+        <img src="assets/fondo.png" alt="Foto sorpresa">
+      </div>
+    </section>
+
+    <!-- Mini juego 3 -->
+    <section id="game3" class="screen fondo1">
+      <h2>Mini Juego 3: Test rápido 💌</h2>
+
+      <div class="quiz">
+        <p>1. ¿Prefieres una cita con películas o un paseo con música?</p>
+        <button class="quiz-btn" data-q="1">Películas 🎬</button>
+        <button class="quiz-btn" data-q="1">Paseo 🎵</button>
+      </div>
+
+      <div class="quiz">
+        <p>2. ¿Quién te hace sonreír más?</p>
+        <button class="quiz-btn" data-q="2">Kirby 💗</button>
+        <button class="quiz-btn" data-q="2">Snoopy 🐾</button>
+        <button class="quiz-btn" data-q="2">Yo UwU 🎵</button>
+      </div>
+
+      <button id="game3-next" class="btn primary hidden">Continuar</button>
+
+      <div class="photo-space">
+        <img src="assets/Naye07.jpg" alt="Foto romántica">
+      </div>
+    </section>
+
+    <!-- Pantalla previa -->
+    <section id="pre-final" class="screen fondo2">
+      <h2>Solo me queda una pregunta 💕</h2>
+      <div class="photo-space">
+        <img src="assets/kirby.png" alt="Foto especial">
+      </div>
+      <button id="go-final" class="btn primary">Continuar</button>
+    </section>
+
+    <!-- Pantalla final -->
+    <section id="final" class="screen fondo3">
+      <h2>¿Puedo ser tu novio? 💖</h2>
+      <div class="final-buttons">
+        <button id="yes-btn" class="btn big yes">Sí 💖</button>
+        <button id="no-btn" class="btn big no">No 💔</button>
+      </div>
+
+      <div class="photo-space">
+        <img src="assets/foto7.jpg" alt="Foto juntos">
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Modal final -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="close-modal" class="modal-close">✖</button>
+      <div id="final-message">
+        <p>Juro que te voy a cuidar, amar y respetar porque lo mereces Nayecitaaa💞<br>
+     
+        <em>“Me encanta poder tenerte en mi vida, saber de ti, que seas esa persona que me complementa y que me des la oprtunidad de caminar a tu lado ❤️”</em></p>
+      </div>
+      <button id="modal-ok" class="btn primary">Cerrar</button>
+    </div>
+  </div>
+
+  <canvas id="confetti-canvas"></canvas>
+  <script src="js/main.js"></script>
+</body>
+</html>
